@@ -1,0 +1,293 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* სანავიგაციო მენიუ */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #222222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+nav a {
+    color: #cccccc;
+    text-decoration: none;
+    padding: 16px 22px;
+    font-size: 16px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #444444;
+    color: #ffffff;
+}
+
+/* ფიქსირებული სოციალური ქსელების პანელი */
+.social-bar {
+    position: fixed;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+}
+
+.social-bar a {
+    display: flex;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    overflow: hidden;
+    transition: width 0.3s ease;
+    padding-left: 16px;
+    white-space: nowrap;
+}
+
+.social-bar a span {
+    margin-left: 14px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.social-bar a:hover {
+    width: 140px;
+}
+
+.fb { background-color: #3b5998; }
+.tw { background-color: #55acee; }
+.ig { background-color: #e4405f; }
+.in { background-color: #0077b5; }
+.gh { background-color: #333333; }
+.yt { background-color: #cd201f; }
+
+/* ძირითადი კონტენტი */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.text-block {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.text-block h2 {
+    margin-bottom: 12px;
+    color: #222;
+}
+
+/* ცხრილი და hover */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 14px;
+    text-align: center;
+    transition: background-color 0.25s, transform 0.25s, color 0.25s;
+}
+
+th {
+    background-color: #222;
+    color: white;
+}
+
+td:hover {
+    background-color: #222222;
+    color: #ffffff;
+    transform: scale(1.03);
+    cursor: pointer;
+}
+
+/* კომენტარის ბლოკი */
+.comment-box {
+    background: #ffffff;
+    border: 2px solid #c94a38;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    max-width: 600px;
+    margin: 40px auto;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.comment-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #ddd;
+    flex-shrink: 0;
+}
+
+.comment-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.comment-content h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.stars {
+    color: #c94a38;
+    font-size: 18px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.comment-content textarea {
+    width: 100%;
+    height: 85px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    resize: none;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.comment-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-cancel {
+    background-color: #77b55a;
+    color: white;
+    border: none;
+    padding: 9px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-send {
+    background-color: #d94350;
+    color: white;
+    border: none;
+    padding: 9px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-cancel:hover,
+.btn-send:hover {
+    opacity: 0.9;
+}
+
+/* Footer */
+footer {
+    background-color: #2b2b2b;
+    color: #cccccc;
+    padding: 45px 20px;
+    margin-top: 50px;
+}
+
+.footer-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    text-align: center;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer-col h4 {
+    color: #ffffff;
+    margin-bottom: 16px;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+    color: #bbbbbb;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-col ul li a:hover {
+    color: #ffffff;
+}
+
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.newsletter-form input {
+    width: 100%;
+    max-width: 280px;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.newsletter-form button {
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 9px 24px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.newsletter-form button:hover {
+    background-color: #ffffff;
+    color: #2b2b2b;
+}
